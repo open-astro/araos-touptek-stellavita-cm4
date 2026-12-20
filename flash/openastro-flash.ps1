@@ -34,7 +34,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $RepoDir   = Split-Path $PSScriptRoot -Parent
 $ImagesDir = Join-Path $RepoDir 'images'
-$ReleaseApi = 'https://api.github.com/repos/open-astro/openastro-touptek-stellavita/releases/latest'
+$ReleaseApi = 'https://api.github.com/repos/open-astro/araos-touptek-stellavita-cm4/releases/latest'
 $ImageName  = 'openastro-touptek-stellavita.img.xz'
 
 function Log($msg) { Write-Host "[flash] $msg" }

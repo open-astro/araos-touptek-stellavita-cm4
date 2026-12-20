@@ -26,7 +26,7 @@ set -euo pipefail
 REPODIR="$(cd "$(dirname "$0")/.." && pwd)"
 IMAGESDIR="$REPODIR/images"
 OS="$(uname -s)"
-RELEASE_API="https://api.github.com/repos/open-astro/openastro-touptek-stellavita/releases/latest"
+RELEASE_API="https://api.github.com/repos/open-astro/araos-touptek-stellavita-cm4/releases/latest"
 IMAGE_NAME="openastro-touptek-stellavita.img.xz"
 
 log()  { echo "[flash] $*"; }
